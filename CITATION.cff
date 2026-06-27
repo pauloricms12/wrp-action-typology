@@ -13,13 +13,34 @@ type: dataset
 version: 1.0.0
 date-released: 2026-06-27
 license: CC-BY-4.0
-# TODO: replace with the Zenodo DOI minted from the first GitHub release / upload.
-doi: 10.5281/zenodo.PLACEHOLDER
-# TODO: fill in the full author list (and ORCIDs) exactly as on the article.
+doi: 10.5281/zenodo.20967260
+# Authors as listed on the article. ORCIDs may be added under each author when available.
 authors:
-  - family-names: PLACEHOLDER
-    given-names: PLACEHOLDER
+  - family-names: "Studart"
+    given-names: "Ticiana Marinho de Carvalho"
+    affiliation: "Department of Hydraulic and Environmental Engineering, Federal University of Ceará, Fortaleza, Brazil"
+    email: ticiana@ufc.br
     # orcid: https://orcid.org/0000-0000-0000-0000
+  - family-names: "Lima"
+    given-names: "Lívia de Oliveira"
+    affiliation: "Department of Hydraulic and Environmental Engineering, Federal University of Ceará, Fortaleza, Brazil"
+    email: livialima.eng@hotmail.com
+  - family-names: "Souza Filho"
+    given-names: "Francisco de Assis de"
+    affiliation: "Department of Hydraulic and Environmental Engineering, Federal University of Ceará, Fortaleza, Brazil"
+    email: assis@deha.ufc.br
+  - family-names: "Rocha"
+    given-names: "Maria Aparecida Melo"
+    affiliation: "Department of Hydraulic and Environmental Engineering, Federal University of Ceará, Fortaleza, Brazil"
+    email: mariaaparecidamrocha@gmail.com
+  - family-names: "Soares"
+    given-names: "Paulo Ricardo Menezes"
+    affiliation: "Department of Teleinformatics Engineering, Federal University of Ceará, Fortaleza, Brazil"
+    email: pauloricms@alu.ufc.br
+  - family-names: "Martins"
+    given-names: "Eduardo Sávio Passos Rodrigues"
+    affiliation: "Institute of Marine Sciences (Labomar), Federal University of Ceará, Fortaleza, Brazil"
+    email: eduardo.martins@ufc.br
 keywords:
   - water governance
   - water resources plans
@@ -33,10 +54,22 @@ keywords:
 references:
   - type: article
     title: "Foundations for Water Governance: Action Typology of Water Resources Plans Based on Deliverable-Oriented Classification"
-    # TODO: complete once published (journal Water, MDPI).
-    journal: "Water (MDPI)"
+    # TODO: replace the DOI once assigned by the journal during production.
+    journal: "Water"
+    publisher:
+      name: "MDPI"
     year: 2026
     doi: 10.3390/PLACEHOLDER
     authors:
-      - family-names: PLACEHOLDER
-        given-names: PLACEHOLDER
+      - family-names: "Studart"
+        given-names: "Ticiana Marinho de Carvalho"
+      - family-names: "Lima"
+        given-names: "Lívia de Oliveira"
+      - family-names: "Souza Filho"
+        given-names: "Francisco de Assis de"
+      - family-names: "Rocha"
+        given-names: "Maria Aparecida Melo"
+      - family-names: "Soares"
+        given-names: "Paulo Ricardo Menezes"
+      - family-names: "Martins"
+        given-names: "Eduardo Sávio Passos Rodrigues"

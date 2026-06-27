@@ -5,7 +5,7 @@ Reproducible dataset and pipeline for the article:
 > **Foundations for Water Governance: Action Typology of Water Resources Plans
 > Based on Deliverable-Oriented Classification**
 > *Water* (MDPI), 2026 — DOI: `10.3390/PLACEHOLDER`
-> Repository DOI (Zenodo): `10.5281/zenodo.PLACEHOLDER`
+> Repository DOI (Zenodo): [`10.5281/zenodo.20967260`](https://doi.org/10.5281/zenodo.20967260)
 
 **In plain terms:** water resources plans list thousands of *actions* (works,
 studies, programmes, etc.). This project provides a consistent way to **label every
