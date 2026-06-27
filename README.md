@@ -36,8 +36,9 @@ to run any code or install anything for that. Just open the files below.
 
 | I want to… | Open this |
 |---|---|
+| **⭐ Get the WHOLE dataset in one file** (all 53 plans, one row per action) | [`data/processed/all_actions.csv`](data/processed/all_actions.csv) · [`data/processed/all_actions.xlsx`](data/processed/all_actions.xlsx) |
 | **See the full classification scheme** (the 13 categories + 160 subtypes) | [`typology/typology_en_table.md`](typology/typology_en_table.md) (English) · [`typology/typology_pt_table.md`](typology/typology_pt_table.md) (Portuguese) |
-| **See every action already classified** — Brazilian states | [`data/processed/brazilian_states.xlsx`](data/processed/brazilian_states.xlsx) (one tab per state) |
+| **See actions per plan** — Brazilian states | [`data/processed/brazilian_states.xlsx`](data/processed/brazilian_states.xlsx) (one tab per state) |
 | **…Brazilian river basins** | [`data/processed/brazilian_basins.xlsx`](data/processed/brazilian_basins.xlsx) (one tab per basin) |
 | **…international plans** | [`data/processed/international/`](data/processed/international/) (one Excel per plan) |
 | **Read the original plan documents (PDFs)** | [`data/raw_pdfs/`](data/raw_pdfs/) |
@@ -128,6 +129,7 @@ python src/extract_international.py    # 19 international plans      (English pr
 # 2) CONSOLIDATE  (Markdown tables → multi-sheet Excel; one sheet per plan)
 python src/consolidate_states.py      # → data/processed/brazilian_states.xlsx
 python src/consolidate_basins.py      # → data/processed/brazilian_basins.xlsx
+python src/build_combined_dataset.py  # → data/processed/all_actions.csv + .xlsx (all 53 plans)
 
 # 3) STATISTICS
 python src/typology_stats.py                 # Brazil typology distribution → figures/
@@ -142,6 +144,35 @@ python src/plot_map_countries.py      # → figures/Mapa_Mundi_Paises_Analisados
 ---
 
 ## The dataset
+
+The easiest entry point is the **combined table** with all 53 plans together,
+`data/processed/all_actions.csv` (and `.xlsx`) — built by
+[`src/build_combined_dataset.py`](src/build_combined_dataset.py). One row per
+classified action, with a canonical English first-order category so Brazilian and
+international rows are directly comparable:
+
+| Column | Description |
+|---|---|
+| `plan_code` | Stable plan code (e.g. `BR-ST-SP`, `BR-BA-Doce`, `ES-EBR`). |
+| `scope` | `brazilian_state` · `brazilian_basin` · `international`. |
+| `country` / `unit` | Country and the state (UF) / basin / region. |
+| `action_original` | Action text, verbatim, in the source language. |
+| `action_english` | English translation (international rows only). |
+| `typology_first_order` | Canonical English first-order category (one of the 13). |
+| `typology_original` | First-order label exactly as produced (PT or EN). |
+| `subtypes` | Subtype hierarchy. |
+| `n_measures` | **How many underlying measures the row represents** — `1` for an individual action; the plan's `Nº Medidas` value for aggregated rows. |
+| `is_aggregated` | `True` when the row stands for several measures. |
+| `source_file` | Where the row came from. |
+
+> **Counting note (important).** The table has **3,329 rows**, but some international
+> rows are *aggregated* — a single row (e.g. a Spanish "IPH measure type" or a Texas
+> "strategy type") stands for many measures, recorded in `n_measures`. The full
+> action count reported in the article (**~11,270**) is therefore
+> **`sum(n_measures)` ≈ 11,298**, not the number of rows. Use rows for category
+> structure, and `sum(n_measures)` for totals.
+
+### Source tables behind the combined file
 
 **Per-plan tables** live in `data/actions_raw/` (Markdown). **Consolidated
 workbooks** live in `data/processed/` (Excel, one sheet per plan).

@@ -20,27 +20,32 @@ authors:
     given-names: "Ticiana Marinho de Carvalho"
     affiliation: "Department of Hydraulic and Environmental Engineering, Federal University of Ceará, Fortaleza, Brazil"
     email: ticiana@ufc.br
-    # orcid: https://orcid.org/0000-0000-0000-0000
+    orcid: "https://orcid.org/0000-0001-9317-3645"
   - family-names: "Lima"
     given-names: "Lívia de Oliveira"
     affiliation: "Department of Hydraulic and Environmental Engineering, Federal University of Ceará, Fortaleza, Brazil"
     email: livialima.eng@hotmail.com
+    orcid: "https://orcid.org/0000-0002-0217-8406"
   - family-names: "Souza Filho"
     given-names: "Francisco de Assis de"
     affiliation: "Department of Hydraulic and Environmental Engineering, Federal University of Ceará, Fortaleza, Brazil"
     email: assis@deha.ufc.br
+    orcid: "https://orcid.org/0000-0001-5989-1731"
   - family-names: "Rocha"
     given-names: "Maria Aparecida Melo"
     affiliation: "Department of Hydraulic and Environmental Engineering, Federal University of Ceará, Fortaleza, Brazil"
     email: mariaaparecidamrocha@gmail.com
+    orcid: "https://orcid.org/0000-0002-5566-8345"
   - family-names: "Soares"
     given-names: "Paulo Ricardo Menezes"
     affiliation: "Department of Teleinformatics Engineering, Federal University of Ceará, Fortaleza, Brazil"
     email: pauloricms@alu.ufc.br
+    orcid: "https://orcid.org/0009-0005-5944-5623"
   - family-names: "Martins"
     given-names: "Eduardo Sávio Passos Rodrigues"
     affiliation: "Institute of Marine Sciences (Labomar), Federal University of Ceará, Fortaleza, Brazil"
     email: eduardo.martins@ufc.br
+    orcid: "https://orcid.org/0000-0002-9858-2541"
 keywords:
   - water governance
   - water resources plans
