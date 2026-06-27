@@ -10,10 +10,11 @@ abstract: >-
   actions from 53 water resources plans (20 Brazilian state plans, 14 Brazilian
   river-basin plans, 19 international plans).
 type: dataset
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-06-27
 license: CC-BY-4.0
-doi: 10.5281/zenodo.20967260
+# Concept DOI — always resolves to the latest version on Zenodo.
+doi: 10.5281/zenodo.20967259
 # Authors as listed on the article. ORCIDs may be added under each author when available.
 authors:
   - family-names: "Studart"
