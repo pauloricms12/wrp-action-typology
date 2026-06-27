@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "description": "Per-plan configuration for the 20 Brazilian STATE water resources plans (PERH). Keyed by state abbreviation (UF), which must match the PDF file name (e.g. AC.pdf -> AC). 'keyword' is the plan-specific term the model should search for; 'pages' scopes the extraction ('todo o documento' = whole document).",
+    "language": "pt",
+    "origin": "brazilian",
+    "unit_label": "Estado"
+  },
+  "AC": { "keyword": "Ações", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "AC.pdf" },
+  "AL": { "keyword": "Ação", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "AL.pdf" },
+  "AM": { "keyword": "Metas", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "AM.pdf" },
+  "AP": { "keyword": "Ação", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "AP.pdf" },
+  "ES": { "keyword": "meta a ser atendida", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "ES.pdf" },
+  "MA": { "keyword": "atividades executivas", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "MA.pdf" },
+  "MG": { "keyword": "subprograma", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "MG.pdf" },
+  "MS": { "keyword": "objetivos específicos", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "MS.pdf" },
+  "MT": { "keyword": "projeto", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "MT.pdf" },
+  "PA": { "keyword": "programas e subprogramas", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "PA.pdf" },
+  "PB": { "keyword": "tópicos dentro de subprogramas ou programas", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "PB.pdf" },
+  "PE": { "keyword": "ações", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "PE.pdf" },
+  "PR": { "keyword": "descrição", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "PR.pdf" },
+  "RJ": { "keyword": "programas", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "RJ.pdf" },
+  "RN": { "keyword": "programa", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "RN.pdf" },
+  "RO": { "keyword": "projetos", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "RO.pdf" },
+  "RS": { "keyword": "projeto", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "RS.pdf" },
+  "SC": { "keyword": "ações", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "SC.pdf" },
+  "SP": { "keyword": "Título da Ação", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "SP.pdf" },
+  "TO": { "keyword": "Ação", "pages": "todo o documento", "language": "pt", "origin": "brazilian", "unit_label": "Estado", "pdf": "TO.pdf" }
+}

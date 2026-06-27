@@ -1,0 +1,209 @@
+{
+  "_meta": {
+    "description": "Per-plan configuration + action provenance for the 19 INTERNATIONAL water resources plans. Keyed by '<Country>/<Region>' (matches the output table path data/actions_raw/international/<Country>/<Region>.md). All use the English prompt/typology; source documents may be in Spanish/French/Chinese/Portuguese and are translated during extraction.",
+    "language": "en",
+    "origin": "international",
+    "nomenclature": {
+      "code": "Stable short plan code: <ISO2-or-region>-<region-slug>. Use to reference a plan/action set unambiguously (e.g. ES-EBR row 5).",
+      "source.pages_doc": "Page numbers AS PRINTED in the document where the extracted actions are located (not the whole-PDF length).",
+      "source.pdf_offset": "Optional. Difference between the PDF viewer page and the printed page, when the document noted one (e.g. '+4' means PDF page = doc page + 4).",
+      "source.location": "Human-readable reference to the exact table/section/annex the actions were taken from.",
+      "source.reference_type": "Controlled vocabulary describing WHERE actions come from: implementation_table | chapter_sections | policy_sections | action_list_table | annex_tables | pdm_measure_codes | iph_measure_type_table | measure_table | pte_programme_table | strategic_objectives | strategy_type_spreadsheet.",
+      "source.n_rows": "Number of action rows in the extracted table (data-derived from the .md). 'documented' note added where the curator's stated total differs."
+    }
+  },
+
+  "Australia/Central_Gippsland": {
+    "code": "AU-CG", "country": "Australia", "region": "Victoria — Central & Gippsland",
+    "language": "en", "origin": "international",
+    "pdf": "Australia/central-and-gippsland-region-sustainable-water-strategy-implementation-plan.pdf",
+    "grain": "Individual actions (implementation table)",
+    "pages": "Chapters 2–10 (implementation tables)",
+    "source": {
+      "pages_doc": "Chapters 2–10", "location": "Implementation Plan action tables, Chapters 2–10 (Ch.5 has no implementation actions)",
+      "reference_type": "implementation_table", "n_rows": 96
+    }
+  },
+  "China/China_National_14FYP": {
+    "code": "CN-NAT", "country": "China", "region": "National (14th Five-Year Plan)",
+    "language": "en", "origin": "international", "pdf": "China/chn227042.pdf",
+    "grain": "Sub-section within action chapters III–XI",
+    "pages": "Chapters III–XI",
+    "source": {
+      "pages_doc": "Chapters III–XI", "location": "Action chapters III–XI, sub-section level (一)(二)…; Chapters I–II context and Ch.XI implementation included",
+      "reference_type": "chapter_sections", "n_rows": 41
+    }
+  },
+  "France/Adour_Garonne": {
+    "code": "FR-AG", "country": "France", "region": "Adour-Garonne",
+    "language": "en", "origin": "international", "pdf": "France/PDM 2022-2027 ADOUR GARONNE.pdf",
+    "grain": "PDM measure code (Annexe 2) + WFD Art.11 national baseline (Annexe 1)",
+    "pages": "Annexe 2 (pp. 390–395) + Annexe 1 (A–L)",
+    "source": {
+      "pages_doc": "390-395", "location": "Annexe 2 complementary measures at code level (37 codes: GOU/ASS/IND/AGR/COL/RES/MIA) + Annexe 1 national regulatory baseline A–L (23 entries)",
+      "reference_type": "pdm_measure_codes", "n_rows": 60
+    }
+  },
+  "France/Corse": {
+    "code": "FR-CO", "country": "France", "region": "Corse",
+    "language": "en", "origin": "international", "pdf": "France/fre_pdm_2022_2027.pdf",
+    "grain": "OSMOSE code (Ch.2) + WFD Art.11-3 paragraph (Ch.4)",
+    "pages": "Chapter 2 + Chapter 4",
+    "source": {
+      "pages_doc": "Chapter 2 + Chapter 4", "location": "Chapter 2 complementary measures at OSMOSE code level (39 codes) + Chapter 4 socle réglementaire national (23 entries: §4.1 + §4.2 A-i…L)",
+      "reference_type": "pdm_measure_codes", "n_rows": 62
+    }
+  },
+  "France/Rhone_Mediterranee": {
+    "code": "FR-RM", "country": "France", "region": "Rhône-Méditerranée",
+    "language": "en", "origin": "international", "pdf": "France/AERMC_2022_PDM_RM_LEGER.pdf",
+    "grain": "OSMOSE code (Ch.2) + WFD Art.11 national baseline (Ch.4)",
+    "pages": "Chapter 2 + Chapter 4",
+    "source": {
+      "pages_doc": "Chapter 2 + Chapter 4", "location": "Chapter 2 complementary measures at OSMOSE code level (50 codes across 6 domains) + Chapter 4 national regulatory baseline (23 entries)",
+      "reference_type": "pdm_measure_codes", "n_rows": 73
+    }
+  },
+  "India/Maharashtra_State_Water_Policy": {
+    "code": "IN-MH", "country": "India", "region": "Maharashtra",
+    "language": "en", "origin": "international", "pdf": "India/State-Water-Policy-2019.pdf",
+    "grain": "Section / sub-section (§8.1–§20)",
+    "pages": "Sections 8–20",
+    "source": {
+      "pages_doc": "§8–§20", "location": "State Water Policy sections §8.1–§20 (sections 1–7 are background, not extracted)",
+      "reference_type": "policy_sections", "n_rows": 32
+    }
+  },
+  "Ireland/Ireland_National": {
+    "code": "IE-NAT", "country": "Ireland", "region": "National",
+    "language": "en", "origin": "international", "pdf": "Ireland/Water-Action-Plan-2024_ENG_v5-National.pdf",
+    "grain": "Individual action row (Chapter 9 table)",
+    "pages": "110-126",
+    "source": {
+      "pages_doc": "110-126", "location": "Chapter 9 — List of Actions (numbered action table; duplicate 'repeat' rows omitted)",
+      "reference_type": "action_list_table", "n_rows": 153, "n_rows_documented": 151
+    }
+  },
+  "LakeChad/Lake_Chad_Basin": {
+    "code": "LCB", "country": "Lake Chad Basin", "region": "Lake Chad Basin (multinational)",
+    "language": "en", "origin": "international", "pdf": "LakeChad/Lake-Chad-Basin-Strategic-Action-Programme-SAP-2023-2037.pdf",
+    "grain": "Action Area level (AA x.x)",
+    "pages": "18-29 (doc pages 13-23)",
+    "source": {
+      "pages_doc": "18-29", "pdf_offset": "-5 (doc pages 13-23)", "location": "Chapter 3 Strategic Action Programme — 25 Action Areas across EQOs 1–4 + cross-cutting Objective 5 (Governance)",
+      "reference_type": "strategic_objectives", "n_rows": 26
+    }
+  },
+  "Mexico/RHA_VII_Cuencas_Centrales": {
+    "code": "MX-RHA7", "country": "Mexico", "region": "RHA VII — Cuencas Centrales",
+    "language": "en", "origin": "international", "pdf": "Mexico/PHR_2021-2024_RHA_VII_CUENCAS_CENTRALES.pdf",
+    "grain": "Línea de acción (Annex X.1 tables)",
+    "pages": "94-120",
+    "source": {
+      "pages_doc": "94-120", "location": "Annex X.1 'Cartera de Proyectos', Tablas 10.1.1–10.6.1 (línea de acción level; individual projects not enumerated)",
+      "reference_type": "annex_tables", "n_rows": 105, "n_rows_documented": 97
+    }
+  },
+  "Portugal/Madeira": {
+    "code": "PT-MAD", "country": "Portugal", "region": "Madeira (RH10)",
+    "language": "en", "origin": "international", "pdf": "Portugal/ISerie-041-2024-03-13sup.pdf",
+    "grain": "Individual measures (Quadro 1)",
+    "pages": "S-7 to S-11",
+    "source": {
+      "pages_doc": "S-7 to S-11", "location": "Quadro 1 — 61 measures organised by 8 thematic areas (AT1–AT8)",
+      "reference_type": "measure_table", "n_rows": 61
+    }
+  },
+  "Portugal/RH3_Douro": {
+    "code": "PT-RH3", "country": "Portugal", "region": "RH3 Douro",
+    "language": "en", "origin": "international", "pdf": "Portugal/PGRH_3_RH1_Parte1.pdf",
+    "grain": "PTE programme category (37 categories, WFD Art.11)",
+    "pages": "p. 44",
+    "source": {
+      "pages_doc": "44", "location": "Quadro 2.6 — 37 PTE programme categories (standard national WFD measure-programme framework; Parte 1 reviews the 2nd cycle only)",
+      "reference_type": "pte_programme_table", "n_rows": 45,
+      "note": "Only the RH1 Parte1 mainland PGRH PDF is retained as representative of the shared 37-category PTE structure used across RH1–RH8."
+    }
+  },
+  "South_Africa/NWRS3": {
+    "code": "ZA-NAT", "country": "South Africa", "region": "National (NWRS3)",
+    "language": "en", "origin": "international", "pdf": "South Africa/Approved National Water Resource Strategy Third Edition (NWRS3) 2023.pdf",
+    "grain": "Strategic objective / programme level",
+    "pages": "Ch.4–Ch.17 (§x.4) + Ch.18 (§18.3.x)",
+    "source": {
+      "pages_doc": "Ch.4–Ch.18", "location": "Strategic Objectives (§x.4) per action chapter Ch.4–Ch.17 + Ch.18 policy-objective sub-sections §18.3.1–18.3.7",
+      "reference_type": "strategic_objectives", "n_rows": 109, "n_rows_documented": 94
+    }
+  },
+  "Spain/Duero": {
+    "code": "ES-DUE", "country": "Spain", "region": "Duero",
+    "language": "en", "origin": "international", "pdf": "Spain/PHD22-27_120_00_ProgMedidas-v08.pdf",
+    "grain": "IPH measure type row (Tabla 34)",
+    "pages": "doc p.152 (Tabla 34); pp.130-131 (Tabla 19)",
+    "source": {
+      "pages_doc": "152; 130-131", "location": "Anejo 12 Programa de Medidas — Tabla 34 IPH measure types (17 rows) + Tabla 19 normative measures (11); individual measures in PHWeb/MÍRAME-IDEDuero, not enumerated",
+      "reference_type": "iph_measure_type_table", "n_rows": 17
+    }
+  },
+  "Spain/Ebro": {
+    "code": "ES-EBR", "country": "Spain", "region": "Ebro",
+    "language": "en", "origin": "international", "pdf": "Spain/A12_PH3c_091_2023-01_A12_PdM_v01.pdf",
+    "grain": "IPH Reporting Type row (Tabla 12.16) + normative + private",
+    "pages": "doc p.56 (Tabla 12.16); pp.130-131 (Tabla 12.14/19)",
+    "source": {
+      "pages_doc": "56; 130-131", "pdf_offset": "+4", "location": "Anejo 12 Programa de Medidas — Tabla 12.16 reporting types + 12 normative measures (Tabla 12.14/19) + 1 private initiative (§3.7); full list in Apéndice 12.01, not enumerated",
+      "reference_type": "iph_measure_type_table", "n_rows": 30
+    }
+  },
+  "Spain/Guadalquivir": {
+    "code": "ES-GUA", "country": "Spain", "region": "Guadalquivir",
+    "language": "en", "origin": "international", "pdf": "Spain/PHGuadalquivir_ANEJO11.pdf",
+    "grain": "IPH measure type row (Tabla 10)",
+    "pages": "doc p.25 (Tabla 10)",
+    "source": {
+      "pages_doc": "25", "location": "Anejo 11 Programa de Medidas — Tabla 10 IPH measure types (17 rows; Types 8 and 10 = 0); measures stored in PHWeb, not enumerated",
+      "reference_type": "iph_measure_type_table", "n_rows": 17
+    }
+  },
+  "Spain/Jucar": {
+    "code": "ES-JUC", "country": "Spain", "region": "Júcar",
+    "language": "en", "origin": "international", "pdf": "Spain/PHJ2227_Anejo10_PdM_2023_01_24.pdf",
+    "grain": "IPH measure type row (Tabla 58)",
+    "pages": "doc p.163 (Tabla 58)",
+    "source": {
+      "pages_doc": "163", "location": "Anejo 10 Programa de Medidas — Tabla 58 IPH measure types (19 rows; Types 08/10/17/18 = 0); 08Mxxxx projects in Apéndices 1–4, not enumerated",
+      "reference_type": "iph_measure_type_table", "n_rows": 19
+    }
+  },
+  "Spain/Segura": {
+    "code": "ES-SEG", "country": "Spain", "region": "Segura",
+    "language": "en", "origin": "international", "pdf": "Spain/Anejo_10_Programa_medidas.pdf",
+    "grain": "IPH group row (Tabla 22)",
+    "pages": "doc p.144 (Tabla 22); pp.62-65 (Tabla 3)",
+    "source": {
+      "pages_doc": "144; 62-65", "location": "Anejo X Programa de Medidas — Tabla 22 IPH groups (19 rows; groups 08 and 18 = 0) + Tabla 3 descriptions; fiches in Annex I, not enumerated",
+      "reference_type": "iph_measure_type_table", "n_rows": 19
+    }
+  },
+  "Spain/Tajo": {
+    "code": "ES-TAJ", "country": "Spain", "region": "Tajo",
+    "language": "en", "origin": "international", "pdf": "Spain/pht2227_an13_programamedidas_dic22.pdf",
+    "grain": "IPH measure type row (Tabla 9)",
+    "pages": "doc p.16 (Tabla 9)",
+    "source": {
+      "pages_doc": "16", "location": "Anejo 13 Programa de Medidas — Tabla 9 IPH measure types (Types 10/17/18 = 0); 648 active measures in Apéndice 2 via PHWEB, not enumerated",
+      "reference_type": "iph_measure_type_table", "n_rows": 19
+    }
+  },
+  "USA-Texas/Texas_chapter07": {
+    "code": "US-TX", "country": "USA-Texas", "region": "Texas (State Water Plan, ch.7)",
+    "language": "en", "origin": "international", "pdf": "USA-Texas/SWP22-Water-For-Texas-chapter07.pdf",
+    "data_source": "USA-Texas/2022SWP_SWPAmd3_RecommendedProjects.xlsx",
+    "grain": "SWP strategy type row (14 types)",
+    "pages": "Chapter 7 + recommended-projects spreadsheet",
+    "source": {
+      "pages_doc": "Chapter 7", "location": "2022SWP_SWPAmd3_RecommendedProjects.xlsx — columns 'Project' and 'Project related water management strategy types' (14 strategy types; Nº Medidas = project count per type; 2,443 unique projects)",
+      "reference_type": "strategy_type_spreadsheet", "n_rows": 14
+    }
+  }
+}

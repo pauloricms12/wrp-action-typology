@@ -1,0 +1,70 @@
+| Ação | Tipologia | Subtipos | Bacia |
+|:---|:---|:---|:---|
+| Elaborar estudo técnico que avalie alternativas de arranjo institucional para a RH-Paraguai, incluindo análise da sustentabilidade técnica, econômica, operacional e de mobilização do CBH Paraguai ou colegiado equivalente | Estudo | Planejamento | Paraguai |
+| Formalizar o arranjo institucional que se mostrar mais adequado para a RH-Paraguai | Ação de Gestão | Governança e articulação institucional - Integração e cooperação interinstitucional | Paraguai |
+| Elaborar estudo de alternativas de implementação de Agência de Água ou entidade que possa desempenhar esse papel para a RH-Paraguai | Estudo | Planejamento - Plano - Agências de Bacia | Paraguai |
+| Realizar pelo menos dois cursos de capacitação para os funcionários de cada órgão gestor estadual quanto às responsabilidades relacionadas ao PRH e sistema de gestão | Formação de recursos humanos | Quadro funcional - Cursos de curta duração/extensão | Paraguai |
+| Desenvolver e aplicar curso de capacitação para os membros dos CBHs estaduais sobre o PRH Paraguai, suas metas, objetivos, diretrizes e programas | Formação de recursos humanos | Membros dos colegiados de recursos hídricos - Cursos de curta duração/extensão | Paraguai |
+| Realizar oficinas de integração anuais entre os CBHs estaduais e o GAP para discussão dos temas de maior relevância para a RH e troca de experiências | Ação de Gestão | Governança e articulação institucional - Integração e cooperação interinstitucional | Paraguai |
+| Elaborar estudo e proposta de revisão da divisão hidrográfica dos estados em UPGs | Estudo | Planejamento - Plano - Plano de Recursos Hídricos - Região Hidrográfica/Bacia | Paraguai |
+| Formalizar a revisão da divisão hidrográfica estadual em UPGs | Ação de Gestão | Governança e articulação institucional | Paraguai |
+| Elaborar estudo de proposição para revisão de procedimentos e metodologia de outorga para aproveitamentos hidrelétricos, com base nos resultados parciais consolidados dos estudos em curso pela ANA para a RH-Paraguai | Estudo | Planejamento - Desenvolvimento de metodologia | Paraguai |
+| Desenvolver estudos para o estabelecimento de vazões ou hidrogramas ecológicos para os principais cursos de água da RH-Paraguai | Estudo | Diagnóstico - Oferta hídrica - Qualidade - Vazão ecológica | Paraguai |
+| Elaborar estudo para avaliação da metodologia utilizada para outorga de diluição de efluentes e desenvolver proposição de melhoria, considerando novos parâmetros de monitoramento (ex. bioindicadores) e cargas difusas | Estudo | Planejamento - Desenvolvimento de metodologia - Gestão da qualidade de água | Paraguai |
+| Formalizar revisão dos procedimentos e critérios de outorga de acordo com os resultados dos estudos previamente elaborados (efeito dos aproveitamentos hidrelétricos, definição de vazões/hidrogramas ecológicos e metodologia para outorga de diluição de efluentes) | Norma | Alocação negociada de água | Paraguai |
+| Implementar as metodologias e procedimentos de outorga propostos | Ação de Gestão | Instrumentos de gestão | Paraguai |
+| Realizar processo de chamamento dos usuários para cadastro e solicitação de outorgas nas microbacias em situação de alto comprometimento hídrico, visando à regularização | Cadastro | Usuários | Paraguai |
+| Definir prioridades de usos dos recursos hídricos nas microbacias em situação de alto comprometimento hídrico | Estudo | Diagnóstico - Demanda hídrica - Critérios de priorização dos usos dos recursos hídricos | Paraguai |
+| Capacitar técnicos dos órgãos gestores para os novos procedimentos estabelecidos | Formação de recursos humanos | Quadro funcional - Cursos de curta duração/extensão | Paraguai |
+| Regulamentar a legislação sobre fiscalização dos usos de recursos hídricos nos estados, com procedimentos e critérios | Norma | Ação de fiscalização - Usos da água | Paraguai |
+| Elaborar detalhamento do plano de ações para as diferentes UPGs da RH-Paraguai em função de suas especificidades | Estudo | Planejamento - Plano - Plano de Recursos Hídricos - Região Hidrográfica/Bacia | Paraguai |
+| Revisar Planos de Bacia Existentes | Estudo | Planejamento - Plano - Plano de Recursos Hídricos - Região Hidrográfica/Bacia | Paraguai |
+| Atualizar o Manual Operativo do PRH Paraguai | Estudo | Planejamento - Plano - Plano de operação | Paraguai |
+| Desenvolver sistema de monitoramento do PRH Paraguai | Projeto (de engenharia) | Sistema de suporte à decisão - Sistema de Apoio ao Gerenciamento de Recursos Hídricos (SAGRH) | Paraguai |
+| Elaborar relatórios anuais de monitoramento do PRH Paraguai e proposta de revisão de metas | Ação de monitoramento | | Paraguai |
+| Desenvolver estudos complementares previstos na Resolução CNRH nº 91/2008 para os rios de domínio da União da RH-Paraguai (propostas de metas e programas de efetivação do enquadramento) | Estudo | Planejamento - Enquadramento de Corpos D'Agua | Paraguai |
+| Aprovar enquadramento dos corpos de água de domínio da União | Ação de Gestão | Instrumentos de gestão | Paraguai |
+| Desenvolver estudos de enquadramento ou revisão para as bacias estaduais (propostas de metas e programas de efetivação do enquadramento) | Estudo | Planejamento - Enquadramento de Corpos D'Agua | Paraguai |
+| Aprovar/Revisar enquadramento dos corpos de água de domínio estadual | Ação de Gestão | Instrumentos de gestão | Paraguai |
+| Implementar o Programa de Efetivação do Enquadramento na RH-Paraguai e elaborar pelo menos um relatório anual de monitoramento e verificação de atendimento às metas progressivas | Programa | Gestão | Paraguai |
+| Inserir o banco de dados do PRH Paraguai no Sistema Nacional de Informações de Recursos Hídricos - SNIRH | Cadastro | | Paraguai |
+| Inserir link no SNIRH para acesso direto às informações da RH-Paraguai e link nos sites dos órgãos gestores estaduais para acesso ao SNIRH - Link RH-Paraguai | Projeto (de engenharia) | Banco de dados - Sistema de informação geral | Paraguai |
+| Incorporar a base de dados dos estudos de avaliação dos efeitos da implantação de aproveitamentos hidrelétricos, em curso pela ANA, à base da RH-Paraguai no SNIRH | Cadastro | | Paraguai |
+| Aprovar macroalocação de água por UPG na RH-Paraguai e estabelecer vazões de entrega | Norma | Alocação negociada de água | Paraguai |
+| Desenvolver estudo de alocação de água em microbacias com altos índices de comprometimento hídrico | Estudo | Planejamento - Plano - Plano de operação | Paraguai |
+| Emitir outorgas coletivas para microbacias com alto índice de comprometimento hídrico de acordo com processos de alocação negociada | Ação de Gestão | Planejamento e operação de reservatórios - Alocação negociada de água | Paraguai |
+| Desenvolver estudo de alternativas de instrumentos econômicos para potencial aplicação na RH-Paraguai | Estudo | Planejamento - Desenvolvimento de metodologia | Paraguai |
+| Desenvolver estudo para a avaliação de metodologias de PSA mais adequadas para implementação na RH-Paraguai | Estudo | Planejamento - Desenvolvimento de metodologia | Paraguai |
+| Elaborar estudo para proposição de rede de monitoramento de águas subterrâneas para a RH-Paraguai | Estudo | Planejamento - Plano | Paraguai |
+| Elaborar estudo para proposição de ajustes na rede de monitoramento de qualidade das águas superficiais (parâmetros, pontos e frequência) | Estudo | Planejamento - Plano | Paraguai |
+| Atualizar a rede de monitoramento hidrometeorológico (qualidade e quantidade) | Desenvolvimento institucional | Equipamento - Equipamento para monitoramento - Postos fluviométricos | Paraguai |
+| Implementar rede de monitoramento de águas subterrâneas | Obra | Infraestrutura hídrica - Poço tubular | Paraguai |
+| Elaborar relatório anual de monitoramento das vazões de entrega e qualidade das águas com base na rede de monitoramento hidrometeorológico | Ação de monitoramento | Rios / Eixos de transferência - Quantidade | Paraguai |
+| Realizar classificação das barragens submetidas à Lei 12.334/2010 quanto à categoria de risco e ao dano potencial associado | Cadastro | Infraestrutura - Barragens | Paraguai |
+| Definir e capacitar equipe técnica dos órgãos gestores para a fiscalização de segurança de barragens | Formação de recursos humanos | Quadro funcional - Cursos de curta duração/extensão | Paraguai |
+| Elaborar plano anual para ações de fiscalização de segurança de barragens | Estudo | Planejamento - Plano - Plano de segurança de barragens | Paraguai |
+| Implementar ações de fiscalização previstas no plano elaborado, priorizando as barragens com maior criticidade na categoria de risco e dano potencial associado | Ação de fiscalização | Estruturas - Barragens | Paraguai |
+| Finalizar PMSBs em andamento e elaborar PMSBs faltantes | Estudo | Planejamento - Plano - Plano Municipal de Saneamento Básico | Paraguai |
+| Atualizar os PMSBs existentes e em elaboração | Estudo | Planejamento - Plano - Plano Municipal de Saneamento Básico | Paraguai |
+| Elaborar estudo para avaliação do potencial de otimização do uso da água na irrigação na RH-Paraguai e apresentar proposta de metas de redução de demandas | Estudo | Diagnóstico - Demanda hídrica | Paraguai |
+| Executar serviços e obras para otimização de usos (irrigação) e redução de perdas (sistemas de abastecimento de água) | Obra | Saneamento - Sistema de abastecimento de água - Redução de perdas (implantação de distritos de medição e controle - DMC) | Paraguai |
+| Elaborar proposta de ações para a redução dos índices de produção de sedimentos na região de planalto | Estudo | Diagnóstico - Oferta hídrica - Qualidade - Áreas de potencial produção de sedimentos | Paraguai |
+| Elaborar estudo e apresentar proposta de alternativas para redução de cargas poluidoras remanescentes de origem difusa na zona rural | Estudo | Diagnóstico - Meio Ambiente - Impactos dos usos na qualidade da água | Paraguai |
+| Executar serviços e obras para redução das cargas poluidoras remanescentes urbanas atendendo às metas progressivas do enquadramento | Obra | Saneamento - Sistema de esgotamento sanitário - Implantação de sistema de esgotamento sanitário | Paraguai |
+| Executar serviços e obras para redução das cargas poluidoras remanescentes de origem difusa na zona rural | Programa | Meio ambiente - Conservação e restauração ambiental - Conservação do solo | Paraguai |
+| Elaborar estudos hidrológicos e sedimentológicos da RH-Paraguai, com avaliação dos efeitos da implantação de aproveitamentos hidrelétricos no regime hidrológico e na dinâmica das inundações na planície do Pantanal | Estudo | Diagnóstico - Oferta hídrica - Quantidade | Paraguai |
+| Elaborar estudos de qualidade de água e hidrossedimentologia da RH-Paraguai, de modo a avaliar alterações que as unidades de geração hidrelétrica possam causar nas condições ecológicas na planície do Pantanal | Estudo | Diagnóstico - Oferta hídrica - Qualidade - Análise qualitativa das águas de reservatórios | Paraguai |
+| Elaborar estudos de ictiofauna, ictioplâncton e pesca da RH-Paraguai, de modo a fornecer subsídios para a avaliação dos impactos econômicos sobre as atividades da pesca e de turismo na região | Estudo | Diagnóstico - Meio Ambiente | Paraguai |
+| Elaborar estudos socioeconômicos e de energia na RH-Paraguai, visando à avaliação de impactos comparativos entre produção de energética, pesca e turismo | Estudo | Diagnóstico | Paraguai |
+| Elaborar análise integrada multicritério para subsidiar o processo de tomada de decisão quanto aos efeitos da implantação de aproveitamentos hidrelétricos em diferentes sub-bacias que compõe a RH-Paraguai | Estudo | Planejamento - Desenvolvimento de metodologia | Paraguai |
+| Desenvolver propostas de ações resultantes dos estudos desenvolvidos | Estudo | Planejamento - Plano | Paraguai |
+| Elaborar Plano de Comunicação e Educação Ambiental para as Ações do PRH Paraguai | Estudo | Planejamento - Plano - Plano de comunicação | Paraguai |
+| Implementar ações do Plano de Comunicação e Educação Ambiental e elaborar relatórios anuais de monitoramento da eficiência das ações | Programa | Meio ambiente - Educação ambiental | Paraguai |
+| Realizar curso voltado a produtores rurais relacionado a alternativas de conservação dos recursos hídricos, controle de cargas difusas e de processos erosivos | Ação de educação e sensibilização | Uso racional | Paraguai |
+| Encaminhar para os Estados e União propostas de criação de UCs conforme APCBs instituídas e recomendadas pelo MMA | Ação de Gestão | Governança e articulação institucional | Paraguai |
+| Desenvolver estudo para avaliação de áreas de vulnerabilidade à contaminação para os aquíferos relacionados aos municípios cujo abastecimento público seja 100% dependente de águas subterrâneas | Estudo | Diagnóstico - Oferta hídrica - Qualidade - Estudo qualitativo das águas subterrânea | Paraguai |
+| Formalizar a criação de pelo menos uma área de restrição de uso dos recursos hídricos conforme proposta apresentada no PRH Paraguai | Ação de Gestão | Instrumentos de gestão | Paraguai |
+| Desenvolver e implementar projetos de proteção e revitalização de APPs | Programa | Meio ambiente - Conservação e restauração ambiental - Recuperação da mata ciliar e áreas degradadas | Paraguai |
+| Contratar projetos de PSA com metodologias propostas no estudo realizado e elaborar relatórios anuais de monitoramento e verificação dos resultados | Programa | Meio ambiente - Programa Produtor de Água | Paraguai |
+| Avaliar critérios relacionados à conservação dos recursos hídricos e considerá-los junto aos critérios do ICMS ecológico como forma de fortalecimento de suas ações | Estudo | Diagnóstico | Paraguai |
+| Elaborar relatórios anuais com os resultados do monitoramento da eficácia das ações de conservação de recursos hídricos na RH-Paraguai | Ação de monitoramento | Áreas degradadas | Paraguai |

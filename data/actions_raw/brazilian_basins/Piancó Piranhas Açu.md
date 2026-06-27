@@ -1,0 +1,16 @@
+| Ação | Tipologia | Subtipos | Bacia |
+|:---|:---|:---|:---|
+| 1.1.2 Retomada da discussão da minuta de deliberação de cobrança pelo uso de recursos hídricos na bacia hidrográfica e sua aprovação no Plenário (AÇÃO NOVA) | Ação de Gestão | Instrumentos de Gestão | Piancó Piranhas Açu |
+| 1.1.3 Elaborar e implementar programa de capacitação da Bacia Hidrográfica dos Rios Piancó-Piranhas-Açu, com foco em gestão de conflitos, uso racional da água, irrigação e PISF. (AÇÃO NOVA) | Formação de Recursos Humanos | Membros dos Colegiados de Recursos Hídricos - Cursos de Curta Duração/Extensão | Piancó Piranhas Açu |
+| 1.2.1 Formalização dos procedimentos para a realização da alocação de água / 1.2.4 Delegação da alocação de água para os Estados (AÇÃO NOVA) | Norma | Alocação Negociada de Água | Piancó Piranhas Açu |
+| 1.3.1.1 Ampliação e modernização da rede de monitoramento de vazão e nível, nos 51 reservatórios estratégicos e em reservatórios complementares selecionados, em especial deve haver foco de monitoramento nos 17 açudes prioritários e nos trechos perenizados | Desenvolvimento Institucional | Equipamento - Equipamento para Monitoramento - Postos Fluviométricos | Piancó Piranhas Açu |
+| 1.3.1.3 Ampliação do monitoramento das captações de água, quanto ao cumprimento das obrigações das outorgas, inclusive por meio de telemetria (AÇÃO NOVA) | Ação de Fiscalização | Usos da Água | Piancó Piranhas Açu |
+| 1.4.1.1 Programa de estímulo ao uso racional da água na irrigação | Programa | Gestão - Uso Racional da Água - Manejo da Água na Irrigação | Piancó Piranhas Açu |
+| 1.4.2.1 Realização de estudo sobre potencial de reúso na bacia | Estudo | Viabilidade - Diversificação da Matriz Hídrica - Reuso da Água | Piancó Piranhas Açu |
+| 1.4.2.2 Implantação de projeto-piloto de reúso de água para agricultura | Obra | Infraestrutura Hídrica - Diversificação da Matriz Hídrica - Reúso de Águas | Piancó Piranhas Açu |
+| 1.4.3.1 Estudo para a elaboração de proposta de modelo de valoração dos serviços ambientais prestados por práticas conservacionistas de água e solo na região do semiárido brasileiro | Estudo | Planejamento - Desenvolvimento de Metodologia | Piancó Piranhas Açu |
+| 1.4.3.2 Elaboração de projeto, incluindo apoio técnico e/ou financeiro, para o estabelecimento do arranjo local que viabilize o PSA | Programa | Meio Ambiente - Programa Produtor de Água | Piancó Piranhas Açu |
+| 1.5.1 Criar programa de ações preventivas para a segurança de barragens, de apoio a intervenções físicas, reparos e obras (AÇÃO NOVA) | Estudo | Planejamento - Plano - Plano de Segurança de Barragens | Piancó Piranhas Açu |
+| 1.5.2 Dar suporte à implementação de sistemas de monitoramento hidrológico e de instrumentação de barragens e de sistemas de alerta para condições de perigo em relação à segurança da barragem (AÇÃO NOVA) | Ação de Monitoramento | Barragem - Instrumentação | Piancó Piranhas Açu |
+| 1.6.3 Estudo para avaliação da implementação do PISF e proposta de aprimoramento do arranjo institucional da Bacia | Estudo | Diagnóstico - Infraestrutura Hídrica | Piancó Piranhas Açu |
+| 2.1.3 Elaboração de estudo sobre o impacto da pequena açudagem na disponibilidade hídrica na Bacia Hidrográfica dos Rios Piancó-Piranhas-Açu | Estudo | Diagnóstico - Oferta Hídrica - Quantidade - Efeitos da Pequena Açudagem | Piancó Piranhas Açu |

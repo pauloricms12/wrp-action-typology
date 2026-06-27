@@ -1,0 +1,45 @@
+**Objetivo:** Você receberá um arquivo PDF contendo o plano de recursos hídricos da **{UNIT_LABEL}: {PLAN_NAME}**. Sua tarefa é atuar como um analista de dados diligente e extrair todos os itens referentes a "{KEYWORD}" especificados no documento.
+
+**ATENÇÃO AO ESCOPO:**
+As tabelas ou listas de ações relevantes encontram-se especificamente nas páginas: **{PAGES}**.
+Por favor, foque sua análise nessas páginas para encontrar os itens.
+
+**Sua Tarefa:** Analise o PDF fornecido e extraia todas as informações relevantes sobre as estratégias de gestão de recursos hídricos focando na palavra-chave "{KEYWORD}". Consolide todas as informações extraídas em uma única e abrangente tabela Markdown.
+
+**Classifique as Ações**: Cada item encontrado deve ser classificado em uma das 13 tipologias principais fornecidas, usando as definições e subtipos detalhados abaixo.
+
+**REGRAS DE CLASSIFICAÇÃO (TIPOLOGIAS E SUBTIPOS):**
+{TYPOLOGY_TEXT}
+
+**TABELA PARA CLASSIFICAÇÃO (TIPOLOGIAS E SUBTIPOS):**
+{TYPOLOGY_TABLE}
+
+**Formato da Saída:**
+
+A tabela Markdown deve ter as seguintes colunas, nesta ordem exata:
+
+* **Ação:** O nome oficial ({KEYWORD}). Retirado exatamente como está no documento.
+* **Tipologia**: Determine qual das 13 tipologias principais (Obra, Serviço, Estudo, Projeto, etc.) é a mais adequada.
+* **Subtipos**: Preencha com a classificação correspondente para os subtipos para cada ação.
+* **{UNIT_LABEL}**: Preencha com "{PLAN_NAME}".
+
+A saída deve conter apenas a tabela em Markdown, sem qualquer outro texto introdutório ou conclusivo e sem blocos de código (```markdown).
+
+**Instruções:**
+
+Cada linha extraída deve ser enquadrada em uma das linhas da TABELA PARA CLASSIFICAÇÃO.
+
+Use os subtipos para detalhar, sendo o mais específico possível em cada ação.
+Exemplos:
+- (Estudo - Diagnóstico - Oferta hídrica - Qualidade - INVENTÁRIO HIDROAMBIENTAL DA ÁGUA (IVA))
+- Desenvolvimento Institucional - Equipamento para Monitoramento - Postos Pluviométricos
+
+Separe os tipos e subtipos com hífens (-) conforme os exemplos acima.
+
+**Passos para Extração:**
+1. Vá até as páginas **{PAGES}**. Se for uma lista numerada (ex: 1.1, 1.2), extraia o texto descritivo ao lado do número.
+2. Identifique a lista de "{KEYWORD}".
+3. Compare a ação descrita com as REGRAS DE CLASSIFICAÇÃO e a TABELA PARA CLASSIFICAÇÃO detalhadas e classifique cada linha.
+4. **Importante:** Se a ação descrita não for claramente aderente a nenhuma das 13 tipologias, preencha a tipologia com "Não aplicável". Apenas classifique as ações que possuírem aderência clara.
+5. Certifique-se de adicionar a tipologia de forma correta, não crie nomes, apenas use os passados nas regras de classificação.
+6. Certifique-se de que a saída contém apenas a tabela crua.

@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "description": "Per-plan configuration for the 14 Brazilian RIVER-BASIN water resources plans. Keyed by basin name, which must match the PDF file name (e.g. 'Doce.pdf' -> 'Doce'). 'keyword' is the plan-specific term the model should search for; 'pages' scopes the extraction to the action tables of each document.",
+    "language": "pt",
+    "origin": "brazilian",
+    "unit_label": "Bacia"
+  },
+  "Doce": { "keyword": "Ação", "pages": "18 a 20", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Doce.pdf" },
+  "Rio Amazonas": { "keyword": "Ações", "pages": "10 a 23", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Rio Amazonas.pdf" },
+  "Rio Grande": { "keyword": "Atividade", "pages": "6 a 141", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Rio Grande.pdf" },
+  "Paraguai": { "keyword": "Metas", "pages": "254 a 261", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Paraguai.pdf" },
+  "Paraiba do Sul": { "keyword": "Ação", "pages": "77 a 83", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Paraiba do Sul.pdf" },
+  "Paranapanema": { "keyword": "Itens numerados (ex: 1.1, 2.1, 2.2)", "pages": "16 a 20", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Paranapanema.pdf" },
+  "Parnaiba": { "keyword": "Subprogramas", "pages": "56 e 57", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Parnaiba.pdf" },
+  "PCJ": { "keyword": "Ação", "pages": "109 a 113", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "PCJ.pdf" },
+  "Piancó Piranhas Açu": { "keyword": "Ação (identificada por números 1.1, 2.1, etc)", "pages": "24 a 29", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Piancó Piranhas Açu.pdf" },
+  "São Francisco": { "keyword": "Atividade", "pages": "244-247; 249-252; 254-257; 259-261; 263-264; 266-267", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "São Francisco.pdf" },
+  "Tocantins Araguaia": { "keyword": "Ações", "pages": "48 a 52", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Tocantins Araguaia.pdf" },
+  "Verde Grande": { "keyword": "Ação", "pages": "5", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Verde Grande.pdf" },
+  "Itajaí": { "keyword": "Objetivos", "pages": "8 a 9", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Itajaí.pdf" },
+  "Tiete": { "keyword": "Ação", "pages": "12 a 17", "language": "pt", "origin": "brazilian", "unit_label": "Bacia", "pdf": "Tiete.pdf" }
+}

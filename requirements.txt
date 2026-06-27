@@ -1,0 +1,22 @@
+# Python dependencies for the WRP action-typology pipeline.
+# Generated from the actual imports in src/.
+#
+# NOTE: Pandoc is an additional SYSTEM dependency (not installable via pip) used
+# by the consolidation step (Markdown -> HTML). Install it from https://pandoc.org
+# (e.g. `sudo apt install pandoc`). A pandas.read_csv fallback runs if Pandoc is absent.
+
+# --- LLM extraction ---
+google-generativeai>=0.7
+
+# --- data handling ---
+pandas>=2.0
+numpy>=1.24
+openpyxl>=3.1          # read/write .xlsx
+lxml>=4.9              # backend for pandas.read_html
+html5lib>=1.1          # backend for pandas.read_html
+tabulate>=0.9          # DataFrame.to_markdown
+
+# --- plotting / maps ---
+matplotlib>=3.7
+seaborn>=0.12
+geopandas>=0.13        # choropleth maps (pulls in shapely, pyproj, fiona)

@@ -1,0 +1,28 @@
+<!-- NOTE: Plan Hidrológico del Tajo 2022-2027 (Anejo 13 — Programa de Medidas).
+     Source: pht2227_an13_programamedidas_dic22.pdf (22 pp., December 2022).
+     648 active individual measures stored in Apéndice 2 (via PHWEB; not individually listed in this PDF).
+     Each row = one IPH measure-type from Tabla 9 (doc p.16), period 2022-2027.
+     Types 10, 17, and 18 have 0 active measures in this cycle.
+     Total investment 2022-2027: 3,780 M€. -->
+
+| Action (Original) | Action (English) | Typology | Subtypes | Country | Region | Nº Medidas |
+|---|---|---|---|---|---|---|
+| Tipo 01 — Reducción de la Contaminación Puntual (299 medidas, €2.087M en 2022-2027; €2.606M total) [Tabla 9] | Type 01 — Point source pollution reduction: mainly wastewater treatment plant construction and upgrading | Infrastructure Work | Sanitation - Wastewater System - implementation | Spain | Tajo | 299 |
+| Tipo 02 — Reducción de la Contaminación Difusa (25 medidas, €14M) [Tabla 9] | Type 02 — Diffuse pollution reduction: agricultural runoff control, buffer strips, good-practice codes | Program | Environment - Conservation and Environmental Restoration | Spain | Tajo | 25 |
+| Tipo 03 — Reducción de la presión por extracción de agua (50 medidas, €402M en 2022-2027; €820M total) [Tabla 9] | Type 03 — Reduction of water extraction pressure: demand-management controls, irrigation efficiency, modernisation | Management Action | Management Instruments | Spain | Tajo | 50 |
+| Tipo 04 — Mejora de las condiciones morfológicas (28 medidas, €98M total) [Tabla 9] | Type 04 — Morphological condition improvement: river channel restoration, barrier removal, sediment management | Service | Infrastructure Maintenance - River bed clearance or channelization | Spain | Tajo | 28 |
+| Tipo 05 — Mejora de las condiciones hidrológicas (8 medidas, €2M) [Tabla 9] | Type 05 — Hydrological condition improvement: ecological-flow regimes, flow augmentation measures | Management Action | Management Strategies | Spain | Tajo | 8 |
+| Tipo 06 — Medidas de conservación y mejora de la estructura y funcionamiento de los ecosistemas acuáticos (42 medidas, €255M) [Tabla 9] | Type 06 — Aquatic ecosystem conservation and improvement: riparian habitat, wetlands, Natura 2000 management | Program | Environment - Conservation and Environmental Restoration - Riparian forest | Spain | Tajo | 42 |
+| Tipo 07 — Mejoras que no aplican sobre una presión concreta pero sí sobre un impacto identificado (2 medidas) [Tabla 9] | Type 07 — Improvements not linked to a specific pressure but to an identified impact | Not applicable | Not applicable | Spain | Tajo | 2 |
+| Tipo 08 — Otras medidas: medidas ligadas a drivers (1 medida) [Tabla 9] | Type 08 — Other driver-linked measures | Not applicable | Not applicable | Spain | Tajo | 1 |
+| Tipo 09 — Medidas específicas de protección de agua potable no ligadas directamente a presiones ni impactos (4 medidas, €5M) [Tabla 9] | Type 09 — Specific drinking-water source protection measures | Infrastructure Work | Sanitation - Water Supply System - implementation | Spain | Tajo | 4 |
+| Tipo 10 — Medidas específicas para sustancias prioritarias (0 medidas) [Tabla 9] | Type 10 — Priority substances specific measures: no measures in this planning cycle | Not applicable | Not applicable | Spain | Tajo | 0 |
+| Tipo 11 — Medidas relacionadas con la mejora de la gobernanza (55 medidas, €184M en 2022-2027; €493M total) [Tabla 9] | Type 11 — Governance improvement: institutional coordination, water-rights management, planning tools | Management Action | Governance and Institutional Articulation - interinstitutional integration and cooperation | Spain | Tajo | 55 |
+| Tipo 12 — Incremento de recursos disponibles (46 medidas, €632M en 2022-2027; €893M total) [Tabla 9] | Type 12 — Increase of available water resources: new reservoirs, desalination, water reuse, aquifer recharge | Infrastructure Work | Water Infrastructure - Dam | Spain | Tajo | 46 |
+| Tipo 13 — Medidas de prevención de inundaciones (20 medidas, €7M) [Tabla 9] | Type 13 — Flood prevention measures: flood-risk mapping, planning, land-use regulation | Study | Planning - Plan - flood control and prevention plan | Spain | Tajo | 20 |
+| Tipo 14 — Medidas de protección frente a inundaciones (18 medidas, €19M) [Tabla 9] | Type 14 — Structural flood protection: dykes, flood-retention dams, channel improvements | Infrastructure Work | Flood Control - dike | Spain | Tajo | 18 |
+| Tipo 15 — Medidas de preparación ante inundaciones (35 medidas, €44M) [Tabla 9] | Type 15 — Flood preparedness: early-warning systems, emergency and contingency plans | Study | Planning - Plan - emergency and contingency plan | Spain | Tajo | 35 |
+| Tipo 16 — Medidas de recuperación y revisión tras inundaciones (8 medidas) [Tabla 9] | Type 16 — Flood recovery and post-event review measures | Management Action | Management Strategies | Spain | Tajo | 8 |
+| Tipo 17 — Otras medidas de gestión del riesgo de inundación (0 medidas) [Tabla 9] | Type 17 — Other flood risk management measures: no measures in this planning cycle | Not applicable | Not applicable | Spain | Tajo | 0 |
+| Tipo 18 — Sin actuaciones para disminuir el riesgo de inundación en un ARPSI (0 medidas) [Tabla 9] | Type 18 — No actions to reduce flood risk in an ARPSI: no measures in this planning cycle | Not applicable | Not applicable | Spain | Tajo | 0 |
+| Tipo 19 — Medidas para satisfacer otros usos asociados al agua (7 medidas, €33M en 2022-2027; €48M total) [Tabla 9] | Type 19 — Measures for other water-related uses: hydropower, recreation, navigation, aquaculture | Not applicable | Not applicable | Spain | Tajo | 7 |

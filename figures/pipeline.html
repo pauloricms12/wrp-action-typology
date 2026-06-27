@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CEPAS — Methodology Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:        #f4f2ec;
+    --paper:     #ffffff;
+    --ink:       #1b1b1a;
+    --ink-soft:  #54514b;
+    --ink-mute:  #9a948b;
+    --rule:      #1b1b1a;
+    --rule-soft: #e3ded4;
+
+    /* phase 1 — preparation (warm) */
+    --p1:        #b08d3c;
+    --p1-band:   #efe7d3;
+    --p1-card:   #faf5e8;
+    --p1-ink:    #6f5817;
+
+    /* phase 2 — extraction (sage) */
+    --p2:        #5a8052;
+    --p2-band:   #dde7d8;
+    --p2-card:   #f0f5ed;
+    --p2-ink:    #38542f;
+
+    /* phase 3 — consolidation (slate) */
+    --p3:        #4a6e93;
+    --p3-band:   #dbe4ec;
+    --p3-card:   #eef3f8;
+    --p3-ink:    #2e4865;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);font-family:'Inter',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;}
+  body{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:40px}
+
+  .figure{
+    width: 1680px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    padding: 52px 56px 56px;
+  }
+
+  /* ── Header ───────────────────────────────────────── */
+  .header{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    padding-bottom:18px;
+    border-bottom: 1.5px solid var(--rule);
+    margin-bottom: 40px;
+  }
+  .h-left .eyebrow{
+    font: 600 14px/1 'JetBrains Mono',monospace;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 12px;
+  }
+  .h-left h1{
+    font: 600 32px/1.12 'Inter';
+    letter-spacing:-0.015em;
+    color: var(--ink);
+  }
+  .h-left h1 em{ font-style: normal; color: var(--ink-soft); font-weight:400;}
+  .h-right{
+    text-align:right;
+    font: 400 14px/1.7 'JetBrains Mono',monospace;
+    color: var(--ink-mute);
+    white-space:nowrap;
+  }
+  .h-right strong{color:var(--ink);font-weight:600;}
+
+  /* ── Phase band ───────────────────────────────────── */
+  .band{
+    display:flex;
+    align-items:stretch;
+    border: 1.5px solid var(--ink);
+    border-radius: 10px;
+    overflow:hidden;
+  }
+  .band + .connector{ }
+  .band.b1{ background: var(--p1-card); }
+  .band.b2{ background: var(--p2-card); }
+  .band.b3{ background: var(--p3-card); }
+
+  .band-label{
+    flex: 0 0 196px;
+    padding: 22px 22px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap: 4px;
+    border-right: 1.5px solid var(--ink);
+    position:relative;
+  }
+  .b1 .band-label{ background: var(--p1-band); }
+  .b2 .band-label{ background: var(--p2-band); }
+  .b3 .band-label{ background: var(--p3-band); }
+
+  .band-label .pnum{
+    font: 600 14px/1 'JetBrains Mono',monospace;
+    letter-spacing:0.16em;
+  }
+  .b1 .pnum{color:var(--p1-ink);}
+  .b2 .pnum{color:var(--p2-ink);}
+  .b3 .pnum{color:var(--p3-ink);}
+  .band-label .pname{
+    font: 600 24px/1.1 'Inter';
+    letter-spacing:-0.01em;
+    color:var(--ink);
+    margin-top: 6px;
+  }
+  .band-label .pdesc{
+    font: 400 15px/1.4 'Inter';
+    color: var(--ink-soft);
+    margin-top: 6px;
+  }
+  .band-label .pcount{
+    margin-top: 14px;
+    font: 500 13px/1 'JetBrains Mono',monospace;
+    letter-spacing:0.06em;
+    color: var(--ink-mute);
+  }
+
+  .band-steps{
+    flex: 1;
+    display:flex;
+    align-items:stretch;
+  }
+
+  /* ── Step card ────────────────────────────────────── */
+  .step{
+    flex: 1;
+    padding: 20px 20px 18px;
+    display:flex;
+    flex-direction:column;
+    border-right: 1px dashed rgba(27,27,26,0.22);
+    position:relative;
+  }
+  .step:last-child{ border-right:none; }
+
+  .step-head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom: 14px;
+  }
+  .step-num{
+    display:flex;align-items:center;gap:8px;
+    font: 600 13px/1 'JetBrains Mono',monospace;
+    letter-spacing:0.14em;
+    color: var(--ink-soft);
+    white-space:nowrap;
+  }
+  .step:not(:last-child)::after {
+    content: "›";
+    position: absolute;
+    right: -5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--paper);
+    color: var(--ink-mute);
+    font-size: 20px;
+    line-height: 1;
+    padding: 0 2px;
+  }
+  .step-num .dot{ flex:0 0 auto; }
+  .step-num .dot{ width:7px;height:7px;border-radius:50%; }
+  .b1 .step-num .dot{ background:var(--p1); }
+  .b2 .step-num .dot{ background:var(--p2); }
+  .b3 .step-num .dot{ background:var(--p3); }
+
+  .tag {
+    font: 600 12px/1 'JetBrains Mono',monospace; 
+    letter-spacing: 0.02em;
+    padding: 5px 8px;
+    border-radius: 5px;
+    border: 1px solid;
+    white-space: nowrap;
+  }
+  .b1 .tag{ color:var(--p1-ink); border-color: rgba(176,141,60,0.5); background:rgba(176,141,60,0.10);}
+  .b2 .tag{ color:var(--p2-ink); border-color: rgba(90,128,82,0.5);  background:rgba(90,128,82,0.10);}
+  .b3 .tag{ color:var(--p3-ink); border-color: rgba(74,110,147,0.5); background:rgba(74,110,147,0.10);}
+
+  .step-title{
+    font: 600 18px/1.25 'Inter';
+    letter-spacing:-0.01em;
+    color: var(--ink);
+    margin-bottom: 8px;
+    text-wrap: pretty;
+  }
+  .step-desc {
+    font: 400 16px/1.55 'Inter';
+    color: var(--ink-soft);
+    text-wrap: pretty;
+  }
+
+  .glyph{
+    margin-top: auto;
+    padding-top: 22px;
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    min-height: 96px;
+  }
+  .b1 .glyph{ color: var(--p1-ink); }
+  .b2 .glyph{ color: var(--p2-ink); }
+  .b3 .glyph{ color: var(--p3-ink); }
+  .glyph svg{ display:block; overflow:visible; }
+
+  /* ── Connectors between bands ─────────────────────── */
+  .connector{
+    height: 34px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+  }
+  .connector::before{
+    content:"";
+    position:absolute;
+    left:50%; top:0; bottom:0;
+    width:1.5px;
+    transform:translateX(-50%);
+    background: repeating-linear-gradient(to bottom, var(--ink) 0 5px, transparent 5px 10px);
+  }
+  .connector .chev{
+    position:relative;
+    background: var(--paper);
+    padding: 2px 0;
+    color: var(--ink);
+  }
+
+  /* ── Footer / legend ──────────────────────────────── */
+  .footer{
+    margin-top: 38px;
+    padding-top: 18px;
+    border-top: 1px solid var(--rule-soft);
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap: 40px;
+  }
+  .legend{display:flex;gap:22px;flex-wrap:wrap;}
+  .legend .item{display:flex;align-items:center;gap:9px;font:400 15px/1 'Inter';color:var(--ink-soft);}
+  .legend .sw{width:13px;height:13px;border-radius:3px;border:1px solid rgba(0,0,0,0.25);}
+  .legend .sw.p1{background:var(--p1);} .legend .sw.p2{background:var(--p2);} .legend .sw.p3{background:var(--p3);}
+  .legend .item b{color:var(--ink);font-weight:600;}
+
+  .caption{
+    flex:1;
+    text-align:right;
+    font: 400 14px/1.55 'Inter';
+    color:var(--ink-mute);
+    max-width: 640px;
+  }
+  .caption b{color:var(--ink-soft);font-weight:500;}
+</style>
+</head>
+<body>
+
+<div class="figure" data-screen-label="01 Pipeline">
+
+  <div class="header">
+    <div class="h-left">
+      <div class="eyebrow"></div>
+      <h1>End-to-end extraction pipeline <em>— from PDF plans to structured tabular output</em></h1>
+    </div>
+    <div class="h-right"></div>
+  </div>
+
+  <div class="band b1">
+    <div class="band-label">
+      <span class="pnum">PHASE 01</span>
+      <span class="pname">Preparation</span>
+      <span class="pdesc">Manual curation &amp; schema definition</span>
+      <span class="pcount">steps 01–02</span>
+    </div>
+    <div class="band-steps">
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num"><span class="dot"></span>STEP 01</span>
+          <span class="tag">input · pdf</span>
+        </div>
+        <div class="step-title">Manual selection &amp; delimitation of plans</div>
+        <div class="step-desc">Source PDF plans are reviewed and their relevant pages are manually annotated.</div>
+        <div class="glyph">
+          <svg width="120" height="84" viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="8"  y="14" width="46" height="60" rx="3" fill="#fff"/>
+            <rect x="24" y="8"  width="46" height="60" rx="3" fill="#fff"/>
+            <rect x="40" y="2"  width="46" height="60" rx="3" fill="#fff"/>
+            <path d="M76 2 v12 h12" fill="none"/>
+            <line x1="48" y1="20" x2="78" y2="20" opacity="0.5"/>
+            <line x1="48" y1="28" x2="78" y2="28" opacity="0.5"/>
+            <line x1="48" y1="36" x2="70" y2="36" opacity="0.5"/>
+            <line x1="48" y1="44" x2="78" y2="44" opacity="0.5"/>
+            <path d="M96 8 v48" stroke-width="1.4"/>
+            <path d="M92 12 l4 -4 l4 4 M92 52 l4 4 l4 -4" stroke-width="1.4" fill="none"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num"><span class="dot"></span>STEP 02</span>
+          <span class="tag">schema · json</span>
+        </div>
+        <div class="step-title">Build the Rules dictionary</div>
+        <div class="step-desc">A controlled vocabulary of action types is encoded as a JSON schema for downstream prompts.</div>
+        <div class="glyph">
+          <svg width="160" height="84" viewBox="0 0 160 84" fill="none" style="height: 100px">
+            <rect x="6" y="8" width="148" height="68" rx="5" fill="#fff" stroke="currentColor" stroke-width="1.6" style="height: 80px"/>
+            <text x="18" y="30" font-family="'JetBrains Mono',monospace" font-size="13" fill="currentColor">{</text>
+            <text x="28" y="46" font-family="'JetBrains Mono',monospace" font-size="13" fill="currentColor">"plan":    <tspan opacity="0.55">"…"</tspan>,</text>
+            <text x="28" y="62" font-family="'JetBrains Mono',monospace" font-size="13" fill="currentColor">"keyword": <tspan opacity="0.55">"…"</tspan></text>
+            <text x="18" y="78" font-family="'JetBrains Mono',monospace" font-size="13" fill="currentColor">}</text>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="connector">
+    <span class="chev">
+      <svg width="20" height="13" viewBox="0 0 20 13" fill="none" stroke="#1b1b1a" stroke-width="1.6"><polyline points="3,3 10,10 17,3"/></svg>
+    </span>
+  </div>
+
+  <div class="band b2">
+    <div class="band-label">
+      <span class="pnum">PHASE 02</span>
+      <span class="pname">LLM Extraction</span>
+      <span class="pdesc">Prompt assembly &amp; typification</span>
+      <span class="pcount">steps 03–06</span>
+    </div>
+    <div class="band-steps">
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num"><span class="dot"></span>STEP 03</span>
+          <span class="tag">api · upload</span>
+        </div>
+        <div class="step-title">Compress &amp; upload files</div>
+        <div class="step-desc">Selected plans are packaged and pushed to the model provider.</div>
+        <div class="glyph">
+          <svg width="100" height="84" viewBox="0 0 100 84" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="20" y="40" width="60" height="38" rx="4" fill="#fff"/>
+            <path d="M20 50 h60" opacity="0.5"/>
+            <circle cx="30" cy="45" r="1.4" fill="currentColor" stroke="none"/>
+            <circle cx="36" cy="45" r="1.4" fill="currentColor" stroke="none"/>
+            <path d="M50 30 v-22" stroke-width="1.8"/>
+            <path d="M40 18 l10 -12 l10 12" stroke-width="1.8" fill="none"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num"><span class="dot"></span>STEP 04</span>
+          <span class="tag">prompt</span>
+        </div>
+        <div class="step-title">Assemble the final prompt</div>
+        <div class="step-desc">Uploaded files are merged with the Rules dictionary to compose the request payload.</div>
+        <div class="glyph">
+          <svg width="120" height="84" viewBox="0 0 120 84" fill="none">
+            <rect x="8"  y="6"  width="40" height="30" rx="3" fill="#fff" stroke="currentColor" stroke-width="1.6"/>
+            <rect x="8"  y="48" width="40" height="30" rx="3" fill="#fff" stroke="currentColor" stroke-width="1.6"/>
+            <line x1="16" y1="16" x2="40" y2="16" stroke="currentColor" opacity="0.5"/>
+            <line x1="16" y1="22" x2="36" y2="22" stroke="currentColor" opacity="0.5"/>
+            <line x1="16" y1="58" x2="40" y2="58" stroke="currentColor" opacity="0.5"/>
+            <line x1="16" y1="64" x2="36" y2="64" stroke="currentColor" opacity="0.5"/>
+            <path d="M48 21 C 66 21, 62 42, 76 42" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <path d="M48 63 C 66 63, 62 42, 76 42" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <rect x="76" y="26" width="36" height="32" rx="4" fill="#fff" stroke="currentColor" stroke-width="1.8"/>
+            <line x1="84" y1="36" x2="104" y2="36" stroke="currentColor" opacity="0.6"/>
+            <line x1="84" y1="42" x2="104" y2="42" stroke="currentColor" opacity="0.6"/>
+            <line x1="84" y1="48" x2="98"  y2="48" stroke="currentColor" opacity="0.6"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num"><span class="dot"></span>STEP 05</span>
+          <span class="tag">llm</span>
+        </div>
+        <div class="step-title">Extraction &amp; typification of actions</div>
+        <div class="step-desc">A Python script uses Google's Gemini-2.5-pro model to read and classify every action against the 13-type typology.</div>
+        <div class="glyph">
+          <svg width="130" height="84" viewBox="0 0 130 84" fill="none">
+            <rect x="6" y="14" width="60" height="56" rx="3" fill="#fff" stroke="currentColor" stroke-width="1.6" style="stroke: rgb(46, 72, 101)"/>
+            <path d="M6 28 h60 M6 42 h60 M6 56 h60 M26 14 v56 M46 14 v56" stroke="currentColor" opacity="0.45"/>
+            <rect x="6" y="14" width="60" height="14" fill="currentColor" opacity="0.85" style="fill: rgb(46, 72, 101)"/>
+            <circle cx="98" cy="42" r="22" fill="#fff" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M90 42 a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="1.6" fill="none"/>
+            <circle cx="98" cy="42" r="3.2" fill="currentColor" stroke="none"/>
+            <path d="M98 20 v6 M98 58 v6 M76 42 h6 M114 42 h6 M82 26 l4 4 M114 54 l-4 -4 M82 58 l4 -4 M114 30 l-4 4" stroke="currentColor" stroke-width="1.4"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num"><span class="dot"></span>STEP 06</span>
+          <span class="tag">format · markdown</span>
+        </div>
+        <div class="step-title">Individual typified tables</div>
+        <div class="step-desc">One Markdown table is emitted per source table, preserving its structure.</div>
+        <div class="glyph">
+          <svg width="120" height="84" viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="6"  y="18" width="44" height="54" rx="3" fill="#fff" style="stroke: rgb(46, 72, 101)"/>
+            <rect x="22" y="12" width="44" height="54" rx="3" fill="#fff" style="stroke: rgb(46, 72, 101)"/>
+            <rect x="38" y="6"  width="44" height="54" rx="3" fill="#fff" style="stroke: rgb(46, 72, 101)"/>
+            <g opacity="0.5">
+              <path d="M38 18 h44 M38 30 h44 M38 42 h44 M38 54 h44 M56 6 v54 M70 6 v54"/>
+            </g>
+            <rect x="38" y="6" width="44" height="12" fill="currentColor" opacity="0.85" stroke="none"/>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="connector">
+    <span class="chev">
+      <svg width="20" height="13" viewBox="0 0 20 13" fill="none" stroke="#1b1b1a" stroke-width="1.6"><polyline points="3,3 10,10 17,3"/></svg>
+    </span>
+  </div>
+
+  <div class="band b3">
+    <div class="band-label">
+      <span class="pnum">PHASE 03</span>
+      <span class="pname">Consolidation</span>
+      <span class="pdesc">Conversion, joining &amp; export</span>
+      <span class="pcount">steps 07–09</span>
+    </div>
+    <div class="band-steps">
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num"><span class="dot"></span>STEP 07</span>
+          <span class="tag">convert · pandoc</span>
+        </div>
+        <div class="step-title">Convert Markdown tables → HTML</div>
+        <div class="step-desc">Pandoc is used to convert and normalize every Markdown table into parseable HTML fragments.</div>
+        <div class="glyph">
+          <svg width="150" height="84" viewBox="0 0 150 84" fill="none">
+            <rect x="6" y="24" width="48" height="36" rx="5" fill="#fff" stroke="currentColor" stroke-width="1.6"/>
+            <text x="30" y="47" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-weight="600" font-size="16" fill="currentColor">MD</text>
+            <path d="M64 42 h22" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M80 36 l8 6 l-8 6" stroke="currentColor" stroke-width="1.6" fill="none"/>
+            <rect x="96" y="24" width="48" height="36" rx="5" fill="#fff" stroke="currentColor" stroke-width="1.6"/>
+            <text x="120" y="47" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-weight="600" font-size="15" fill="currentColor">HTML</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num"><span class="dot"></span>STEP 08</span>
+          <span class="tag">join</span>
+        </div>
+        <div class="step-title">Join all tables into a DataFrame</div>
+        <div class="step-desc">HTML fragments are parsed and aggregated into a single Pandas DataFrame for robust data structuring.</div>
+        <div class="glyph">
+          <svg width="120" height="84" viewBox="0 0 120 84" fill="none">
+            <rect x="10" y="8" width="100" height="68" rx="4" fill="#fff" stroke="currentColor" stroke-width="1.6"/>
+            <rect x="10" y="8" width="100" height="16" fill="currentColor" opacity="0.85" stroke="none"/>
+            <rect x="10" y="8" width="22" height="68" fill="currentColor" opacity="0.18" stroke="none"/>
+            <g stroke="currentColor" opacity="0.45" stroke-width="1.2">
+              <path d="M32 8 v68 M58 8 v68 M84 8 v68"/>
+              <path d="M10 24 h100 M10 37 h100 M10 50 h100 M10 63 h100"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num"><span class="dot"></span>STEP 09</span>
+          <span class="tag">output · xlsx</span>
+        </div>
+        <div class="step-title">Final consolidated table</div>
+        <div class="step-desc">The unified dataset is exported as a spreadsheet for review and downstream analysis.</div>
+        <div class="glyph">
+          <svg width="110" height="84" viewBox="0 0 110 84" fill="none">
+            <rect x="8" y="6" width="76" height="72" rx="4" fill="#fff" stroke="currentColor" stroke-width="1.6" style="stroke: rgb(56, 84, 47)"/>
+            <g stroke="currentColor" opacity="0.4" stroke-width="1.2">
+              <path d="M8 26 h76 M8 44 h76 M8 62 h76 M33 6 v72 M58 6 v72"/>
+            </g>
+            <rect x="8" y="6" width="76" height="20" fill="currentColor" opacity="0.85" stroke="none" style="fill: rgb(56, 84, 47)"/>
+            <rect x="60" y="52" width="42" height="26" rx="4" fill="currentColor" stroke="none" style="fill: rgb(56, 84, 47)"/>
+            <text x="81" y="69" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-weight="600" font-size="14" fill="#fff">XLSX</text>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="legend">
+      <div class="item"><span class="sw p1"></span><b>01 Preparation</b> — inputs &amp; schema</div>
+      <div class="item"><span class="sw p2"></span><b>02 LLM Extraction</b> — typification</div>
+      <div class="item"><span class="sw p3"></span><b>03 Consolidation</b> — export</div>
+    </div>
+    <div class="caption"></div>
+  </div>
+
+</div>
+
+</body>
+</html>

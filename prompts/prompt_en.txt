@@ -1,0 +1,42 @@
+**Objective:** You will receive a PDF file containing the water resources plan for **{COUNTRY} — {REGION}**. Act as a diligent data analyst and extract every relevant water management **action / measure** described in the document.
+
+**SCOPE:**
+The relevant tables or lists of actions are found specifically on pages: **{PAGES}**.
+Extraction grain for this plan: **{GRAIN}**.
+Please focus your analysis on those pages and that grain to find the items.
+
+**Your Task:** Analyse the provided PDF and extract all relevant water resources management actions at the grain indicated above. Consolidate everything into a single, comprehensive Markdown table. The source document may be written in a language other than English — translate each action concisely into English while keeping the original text verbatim in a separate column.
+
+**Classify the Actions:** Each item found must be classified into one of the 13 first-order typologies provided, using the definitions and subtypes detailed below.
+
+**CLASSIFICATION RULES (TYPOLOGIES AND SUBTYPES):**
+{TYPOLOGY_TEXT}
+
+**CLASSIFICATION TABLE (TYPOLOGIES AND SUBTYPES):**
+{TYPOLOGY_TABLE}
+
+**Output Format:**
+
+The Markdown table must have the following columns, in this exact order:
+
+* **Action (Original):** verbatim text of the action/measure, in the original language of the document.
+* **Action (English):** a concise English translation/summary of the action.
+* **Typology:** exactly one of the 13 first-order categories (Infrastructure Work, Service, Study, Project, Program, Inspection Action, Registry, Monitoring Action, Human Resources Development, Education and Awareness Action, Norm, Institutional Development, Management Action).
+* **Subtypes:** the `2nd Order - 3rd Order - 4th Order` hierarchy, as specific as possible. Use `Not applicable` when the lower-order detail does not fit.
+* **Country:** fill with "{COUNTRY}".
+* **Region:** fill with "{REGION}".
+
+The output must contain only the raw Markdown table, with no introductory or concluding text and no code fences (```markdown).
+
+**Instructions:**
+
+Each extracted row must be matched to one of the rows of the CLASSIFICATION TABLE.
+
+Use the subtypes to add detail, being as specific as possible for each action.
+Examples:
+- Study - Diagnosis - Water Supply (Quality) - hydroenvironmental inventory of water (HEI/IVA)
+- Institutional Development - Equipment for Monitoring - Rainfall gauging stations
+
+Separate the orders/subtypes with hyphens (-) as in the examples above.
+
+**Important:** If an action is not clearly aligned with any of the 13 typologies, set Typology to "Not applicable". Only classify actions with a clear fit. Do not invent typology names — use only those given in the classification rules. Make sure the output contains only the raw table.

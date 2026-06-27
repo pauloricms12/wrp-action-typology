@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite both the article and this repository."
+title: "Water Action Typology — Data and Code for a Deliverable-Oriented Classification of Water Resources Plan Actions"
+abstract: >-
+  Dataset and reproducible pipeline accompanying the article "Foundations for
+  Water Governance: Action Typology of Water Resources Plans Based on
+  Deliverable-Oriented Classification". Provides a 13-category / 160-subtype
+  action typology (bilingual PT/EN), the hybrid human + LLM (Gemini) extraction
+  and classification code, and the validated dataset of ~11,270 classified
+  actions from 53 water resources plans (20 Brazilian state plans, 14 Brazilian
+  river-basin plans, 19 international plans).
+type: dataset
+version: 1.0.0
+date-released: 2026-06-27
+license: CC-BY-4.0
+# TODO: replace with the Zenodo DOI minted from the first GitHub release / upload.
+doi: 10.5281/zenodo.PLACEHOLDER
+# TODO: fill in the full author list (and ORCIDs) exactly as on the article.
+authors:
+  - family-names: PLACEHOLDER
+    given-names: PLACEHOLDER
+    # orcid: https://orcid.org/0000-0000-0000-0000
+keywords:
+  - water governance
+  - water resources plans
+  - action typology
+  - classification
+  - large language models
+  - Gemini
+  - Brazil
+  - river basin management
+# Cite the article this repository supports:
+references:
+  - type: article
+    title: "Foundations for Water Governance: Action Typology of Water Resources Plans Based on Deliverable-Oriented Classification"
+    # TODO: complete once published (journal Water, MDPI).
+    journal: "Water (MDPI)"
+    year: 2026
+    doi: 10.3390/PLACEHOLDER
+    authors:
+      - family-names: PLACEHOLDER
+        given-names: PLACEHOLDER
